@@ -2,15 +2,15 @@
 #' write_gpkg
 #'
 #' Can't write gpkg to network server
-#' This function takes an sf object and filepath to write
+#' This function takes an sf object and filepath to write 
 #' Writes a temp file to local home drive and then moves it to the filepath
 #' Dependencies: sf, magrittr
 #'
-#' @param .data
-#' @param .filepath_to_write
+#' @param .data (sf object - preferably wide data)
+#' @param .filepath_to_write (file path and file name with ".gpkg" extension)
 #'
 #' @returns
-#' @export
+#' @export writes geopackage to destination, returns new file address silently
 #'
 #'
 #' @examples
